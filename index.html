@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TCP/IP Protocol Suite</title>
+  <style>
+    :root { color-scheme: light; font-family: "Segoe UI", Arial, sans-serif; color: #172033; background: #f3f6fb; }
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 40px 18px; }
+    main { max-width: 960px; margin: auto; }
+    .hero, .panel { background: white; border: 1px solid #e2e8f0; border-radius: 18px; box-shadow: 0 12px 32px #14213d0d; }
+    .hero { padding: 34px; background: linear-gradient(135deg, #10264b, #174e84); color: white; }
+    .eyebrow { color: #b8d7ff; text-transform: uppercase; letter-spacing: .14em; font-size: .78rem; font-weight: 700; }
+    h1 { margin: 12px 0; font-size: clamp(2rem, 5vw, 3.2rem); }
+    .hero p { margin: 0; color: #dbeafe; line-height: 1.6; }
+    .student { margin-top: 24px; display: flex; flex-wrap: wrap; gap: 12px; }
+    .student span { border: 1px solid #ffffff45; border-radius: 999px; padding: 9px 14px; color: #f8fbff; }
+    .panel { margin-top: 22px; padding: 26px; }
+    h2 { margin: 0 0 8px; }
+    .hint { color: #64748b; margin: 0 0 20px; }
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; text-align: left; }
+    th, td { padding: 13px 12px; border-bottom: 1px solid #e8edf4; }
+    thead th { color: #475569; font-size: .82rem; text-transform: uppercase; letter-spacing: .06em; }
+    tbody tr:last-child th, tbody tr:last-child td { border-bottom: 0; }
+    tbody th { color: #155da2; }
+    footer { padding: 18px 4px; color: #64748b; font-size: .9rem; }
+    @media (max-width: 560px) { body { padding: 18px 12px; } .hero, .panel { padding: 22px; } th, td { padding: 10px 8px; } }
+  </style>
+</head>
+<body>
+<main>
+  <header class="hero">
+    <div class="eyebrow">Computer Networks · Experiment 01</div>
+    <h1>TCP/IP Protocol Suite</h1>
+    <p>A quick guide to common protocols and the layers where they operate.</p>
+    <div class="student"><span>Name: Lakshan S.</span><span>Register No.: 19AI414</span></div>
+  </header>
+  <section class="panel" aria-labelledby="protocol-heading">
+    <h2 id="protocol-heading">Protocol List</h2>
+    <p class="hint">The TCP/IP model groups network communication into four layers.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Layer</th><th>Protocol</th><th>Purpose</th></tr></thead>
+        <tbody>
+          <tr><td>Application</td><th scope="row">HTTP</th><td>Transfers web pages and API data.</td></tr>
+          <tr><td>Application</td><th scope="row">HTTPS</th><td>HTTP secured with TLS encryption.</td></tr>
+          <tr><td>Application</td><th scope="row">DNS</th><td>Looks up the IP address for a domain name.</td></tr>
+          <tr><td>Application</td><th scope="row">SMTP</th><td>Sends email between mail servers.</td></tr>
+          <tr><td>Application</td><th scope="row">FTP</th><td>Transfers files between computers.</td></tr>
+          <tr><td>Application</td><th scope="row">SSH</th><td>Provides secure remote login and command access.</td></tr>
+          <tr><td>Transport</td><th scope="row">TCP</th><td>Reliable, ordered, connection-based delivery.</td></tr>
+          <tr><td>Transport</td><th scope="row">UDP</th><td>Connectionless delivery with low overhead.</td></tr>
+          <tr><td>Internet</td><th scope="row">IPv4</th><td>Routes packets using 32-bit addresses.</td></tr>
+          <tr><td>Internet</td><th scope="row">IPv6</th><td>Routes packets using 128-bit addresses.</td></tr>
+          <tr><td>Internet</td><th scope="row">ICMP</th><td>Carries network diagnostics and error messages.</td></tr>
+          <tr><td>Link</td><th scope="row">Ethernet</th><td>Moves frames across wired local networks.</td></tr>
+          <tr><td>Link</td><th scope="row">Wi-Fi (IEEE 802.11)</th><td>Moves frames across wireless local networks.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+  <footer>Served locally by a Python HTTP server at 127.0.0.1:8000.</footer>
+</main>
+</body>
+</html>
+
